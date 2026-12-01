@@ -97,7 +97,7 @@ npx wrangler deploy        # uploads the Worker + the page
 ```
 
 First deploy gives you a `*.workers.dev` URL, e.g.
-`https://jeffventures-canada.<your-subdomain>.workers.dev`. Open it and check
+`https://canada-conditions.<your-subdomain>.workers.dev`. Open it and check
 that the page loads and `/api/conditions` returns JSON
 (`https://<that-url>/api/conditions`).
 
@@ -105,11 +105,11 @@ that the page loads and `/api/conditions` returns JSON
 
 In the Cloudflare dashboard:
 
-1. **Workers & Pages** → click **jeffventures-canada** → **Settings** →
+1. **Workers & Pages** → click **canada-conditions** → **Settings** →
    **Domains** → **Add custom domain** → enter `canada.jeffventures.org` →
    **Add domain**. Cloudflare creates the DNS record for you.
 2. (Alternative: add a `CNAME` in **DNS → Records**: name `canada`, target
-   `jeffventures-canada.<your-subdomain>.workers.dev`, proxied/on.)
+   `canada-conditions.<your-subdomain>.workers.dev`, proxied/on.)
 
 Wait a minute for DNS, then open https://canada.jeffventures.org. The lock
 icon should show a valid certificate — Cloudflare issues it automatically.
