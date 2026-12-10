@@ -1,0 +1,28 @@
+# Canada Conditions — canada.jeffventures.org
+
+> Live western Canada ski conditions: roads, resorts, and snow for BC and Alberta, at a glance before you drive up. Metric throughout: snow in cm, temperatures in °C, wind in km/h.
+
+## What this site is
+
+A single-page dashboard for planning a ski day or trip in western Canada. It covers:
+
+- **Roads to the mountains** — DriveBC road events for the Sea-to-Sky (Hwy 99), Trans-Canada (Hwy 1 BC), Coquihalla (Hwy 5), Okanagan (Hwy 97), Crowsnest (Hwy 3), Banff–Radium (Hwy 93), and Yellowhead (Hwy 16) corridors, with links to 511 Alberta for Alberta highways. BC winter tire rules (Oct 1–Apr 30) are noted.
+- **Resorts** — 28 BC and Alberta ski resorts, including Whistler Blackcomb, Banff Sunshine, Lake Louise, Mt. Norquay, Revelstoke, Kicking Horse, Fernie, Panorama, Red Mountain, SilverStar, Big White, and Sun Peaks. Each card shows lift/run counts, lift status where live data is available (SilverStar, Mt. Norquay, and Whistler Blackcomb when reachable), the 3-day snow outlook, and a link to the resort's official site. Filterable by pass: Ikon, Epic, Indy, or Independent.
+- **Weather & snow forecast** — Today plus the next 6 days for 26 mountain places, from Open-Meteo's multi-model forecast (best match, GFS, ECMWF, ICON), with snow level and day/night snowfall split, plus a link to the official Environment Canada forecast for each place.
+
+Data refreshes every 10 minutes (road data cached 5 minutes on the server). Cards can be pinned to the top; the pass filter narrows both the resort grid and the forecast cards together.
+
+## Sources
+
+DriveBC Open511 API · 511 Alberta · resort lift status direct from resorts where available · Ikon / Epic / Indy Pass rosters (verified Dec 1, 2026) · Open-Meteo · Environment Canada · OpenSkiMap / Wikipedia (lift & run counts).
+
+## Related sites
+
+- [JeffVentures — home](https://jeffventures.org/)
+- [Tahoe Conditions](https://tahoe.jeffventures.org/)
+- [Utah Conditions](https://utah.jeffventures.org/)
+- [Colorado Conditions](https://colorado.jeffventures.org/)
+- [Japan Conditions](https://japan.jeffventures.org/)
+- [Ice Coast Conditions](https://icecoast.jeffventures.org/)
+- [JeffVentures Videos](https://videos.jeffventures.org/)
+- [JeffEats — food reviews](https://jeffeats.jeffventures.org/)
